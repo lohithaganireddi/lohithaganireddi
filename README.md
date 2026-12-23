@@ -1,67 +1,143 @@
-# Hi, I'm Lohitha Sai Priya Devi 👋
+# 👋 Hi, I'm Lohitha Sai Priya Devi
 
-### B.Tech CSE (AI & ML) Student | Aspiring Software Engineer
+### B.Tech CSE (AI & ML) | Aspiring Software Engineer | Python Developer
 
-I am a Computer Science student specializing in **Artificial Intelligence and Machine Learning**, with an interest in software development, problem solving, and building practical applications.
+I'm a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning** at SASI Institute of Technology and Engineering.
 
-I enjoy learning new technologies, developing projects, and continuously improving my programming and problem-solving skills.
+I'm passionate about software development, problem-solving, and building practical applications. I enjoy exploring new technologies, developing projects, and continuously improving my programming skills.
 
-## 💻 Technical Skills
-
-* **Programming:** Java, Python, C
-* **Database:** SQL, SQLite
-* **Web Development:** HTML, CSS, JavaScript
-* **Frameworks & Libraries:** Flask, Chart.js
-* **AI & ML:** Machine Learning fundamentals
-* **Tools:** Git, GitHub, VS Code
-
-## 🌱 Currently Learning
-
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* Machine Learning
-* Backend Development
-* Software Development Practices
-
-## 🚀 Featured Project
-
-### 💰 FinSight — Personal Finance & Investment Intelligence Platform
-
-A web-based personal finance platform designed to help users manage and understand their finances through a centralized dashboard.
-
-**Key features:**
-
-* Expense tracking and categorization
-* Budget management
-* Investment tracking
-* Financial goal management
-* Financial analytics and interactive charts
-* Financial health insights
-* Personalized financial recommendations
-* Notification and financial alert functionality
-
-**Technology:** Python, Flask, SQLite, HTML, CSS, JavaScript, Chart.js
-
-🔗 [View FinSight on GitHub](https://github.com/lohithaganireddi/infosysFinsit)
-
-## 🎯 Career Objective
-
-To build a strong foundation in software engineering and AI/ML while developing practical solutions, gaining industry experience, and contributing to meaningful technology projects.
-
-## 📫 Connect With Me
-
-* 💼 LinkedIn: [linkedin.com/in/priya-ganireddi-ab6a992a0](https://www.linkedin.com/in/priya-ganireddi-ab6a992a0)
-* 💻 GitHub: [github.com/lohithaganireddi](https://github.com/lohithaganireddi)
-
-## ⭐ Interests
-
-* Software Development
-* Artificial Intelligence & Machine Learning
-* Data Structures & Algorithms
-* Problem Solving
-* Building Practical Projects
-* Continuous Learning
+- 🎓 B.Tech CSE (AI & ML) — Expected 2027
+- 💻 Primary Programming Language: Python
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Software Development
+- 🌱 Currently strengthening my DSA, OOP, SQL, and backend development skills
+- 🎯 Goal: Become a technically strong software engineer and build impactful applications.
 
 ---
 
-### Thanks for visiting my profile! 👋
+## 💻 Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming Languages | Python, Java, C |
+| Web Technologies | HTML, CSS, JavaScript |
+| Backend Development | Flask, FastAPI, REST APIs |
+| Databases | SQL, SQLite |
+| Libraries | Chart.js |
+| Core Concepts | DSA, OOP, Problem Solving |
+| Tools | Git, GitHub, VS Code, Google Colab |
+| AI/ML | Machine Learning Fundamentals, Generative AI |
+
+---
+
+## 🚀 Featured Projects
+
+### 💰 1. FinSight — Personal Finance & Investment Intelligence Platform
+
+A web-based financial management application that helps users track expenses, manage budgets, monitor investments, and understand their financial health through an interactive dashboard.
+
+**Key Features**
+- Expense tracking and categorization
+- Budget and financial goal management
+- Investment tracking
+- Financial reports and analytics
+- Interactive charts and dashboards
+- Financial health insights
+- User authentication and database-backed records
+
+**Tech Stack:** Python, Flask, SQLite, HTML, CSS, JavaScript, Chart.js
+
+🔗 **[GitHub Repository](https://github.com/lohithaganireddi/infosysFinsit)**
+
+🌐 **[Live Demo](https://infosysfinsit.onrender.com/)**
+
+---
+
+### 🤖 2. SmartFinancial Advisor — Agentic AI Financial Platform
+
+An AI-powered financial intelligence project designed to analyze financial information and provide users with personalized financial insights through agent-based workflows.
+
+**Key Features**
+- Financial data analysis
+- Stock and cryptocurrency information integration
+- Financial news and sentiment analysis
+- Risk assessment
+- Portfolio insights and recommendations
+- User authentication and personalized history
+- Backend API development
+
+**Tech Stack:** Python, FastAPI, React, Financial APIs, Agentic AI
+
+🌐 **[Live Application](https://financial-investment-advisor.vercel.app/)**
+
+💻 **[GitHub Repository](https://github.com/lohithaganireddi/Financial-Investment-Advisor)**
+
+---
+
+## 🎓 Internship Experience
+
+### 1. Infosys Springboard Virtual Internship 7.0
+**Python Virtual Intern | Completed | 2026**
+
+- Completed 10 Python courses.
+- Strengthened programming fundamentals and logical problem-solving.
+- Practiced Python programming and application development.
+
+📜 [View Internship Certificate](https://drive.google.com/file/d/1_u8_rmuZgYTOjwHujQe0bd1nBGl3Y0Df/view?usp=drive_link)
+
+### 2. Huebits — Generative AI Internship
+**Generative AI Intern | Completed | 2026**
+
+- Worked on a Financial Investment Advisor project.
+- Explored Generative AI and AI-assisted financial analysis.
+- Gained practical exposure to AI-driven financial insights.
+
+📜 [View Internship Certificate](https://drive.google.com/file/d/1c6vVK3e0aElXrxd29bRJ51sW6mxFFuZw/view?usp=drive_link)
+
+### 3. Wipro TalentNext
+**.NET Full Stack Training | 2026**
+
+- Completed training milestones in .NET Full Stack development.
+- Gained exposure to full-stack development concepts.
+
+---
+
+## 📊 Coding & Problem Solving
+
+I regularly practice programming problems to improve my logical thinking and coding skills.
+
+- 🟢 [LeetCode](https://leetcode.com/u/user8029Ti/) — 61 problems solved
+- 🟡 [CodeChef](https://www.codechef.com/users/priyaganireddi) — 1★ Coder
+
+---
+
+## 🏆 Workshops & Activities
+
+- Participated in a 24-hour Smart Campus Management Hackathon at NIT Andhra Pradesh.
+- Attended an AWS Workshop at NIT Andhra Pradesh.
+- Participated in a Generative AI Workshop at SASI Institute of Technology and Engineering.
+
+---
+
+## 🌱 Currently Learning
+
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems and SQL
+- Machine Learning
+- Backend Development
+- Software Engineering Practices
+
+---
+
+## 📫 Connect With Me
+
+## 📫 Connect With Me
+
+- 💼 **LinkedIn:** [Lohitha Sai Priya Devi](https://linkedin.com/in/priya-ganireddi-ab6a992a0/)
+- 💻 **GitHub:** [lohithaganireddi](https://github.com/lohithaganireddi)
+- 📧 **Email:** [priya.ganireddi@sasi.ac.in](mailto:priya.ganireddi@sasi.ac.in)
+
+
+### ✨ Thanks for visiting my profile!
+
+*Learning continuously, building projects, solving problems, and growing as a software engineer.* 🚀
