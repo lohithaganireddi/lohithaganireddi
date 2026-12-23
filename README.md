@@ -129,14 +129,9 @@ I regularly practice programming problems to improve my logical thinking and cod
 
 ---
 
-## 📫 Connect With Me
+📫 Connect With Me
 
-## 📫 Connect With Me
-
-- 💼 **LinkedIn:** [Lohitha Sai Priya Devi](https://linkedin.com/in/priya-ganireddi-ab6a992a0/)
-- 💻 **GitHub:** [lohithaganireddi](https://github.com/lohithaganireddi)
-- 📧 **Email:** [priya.ganireddi@sasi.ac.in](mailto:priya.ganireddi@sasi.ac.in)
-
+<p align="left"> <a href="https://linkedin.com/in/priya-ganireddi-ab6a992a0/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/> </a> <a href="https://github.com/lohithaganireddi" target="_blank"> <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/> </a> <a href="mailto:priya.ganireddi@sasi.ac.in"> <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/> </a> </p>
 
 ### ✨ Thanks for visiting my profile!
 
