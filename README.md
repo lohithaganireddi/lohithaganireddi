@@ -93,13 +93,13 @@ An AI-powered financial intelligence project designed to analyze financial infor
 
 📜 [View Internship Certificate](https://drive.google.com/file/d/1c6vVK3e0aElXrxd29bRJ51sW6mxFFuZw/view?usp=drive_link)
 
-### 3. Wipro TalentNext
-**.NET Full Stack Training | 2026**
+### 3. Wipro TalentNext — .NET Full Stack Training
+**.NET Full Stack Trainee | 2026**
 
-- Completed training milestones in .NET Full Stack development.
-- Gained exposure to full-stack development concepts.
+- Completed four training milestones in .NET Full Stack development.
+- Gained exposure to full-stack development concepts and technologies.
 
----
+📜 [View .NET Full Stack Training Certificate](https://drive.google.com/file/d/1CTR7XFcvvX7dGZBcDAB1P28Vmtl_EhuM/view?usp=drive_link)
 
 ## 📊 Coding & Problem Solving
 
